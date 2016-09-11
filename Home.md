@@ -1,6 +1,6 @@
 ## Where other development tools stop, Deploy Manager begins. 
 
-We realized as database developers, we do so much more then coding. Just imagine, every single day you deal with: 
+We realized, as database developers, we do so much more then coding. Just imagine, every single day you deal with: 
 * multiple tasks (obviously)
 * multiple environments and projects
 * multiple versions of database objects
