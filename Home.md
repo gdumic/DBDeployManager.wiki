@@ -7,5 +7,5 @@ We realized, as database developers, we do so much more then coding. Just imagin
 * multiple versions of database objects
 * multi-user (team) development and coding
 
-How do you manage in balancing all this daily challenges ? If you strive to be more productive and organized, try this free tool. Manage scripts, compare, version & deploy new object versions, perform automatic testing on database objects..all in a click.
+How do you manage in balancing all this daily challenges ? If you strive to be more productive and organized, try this free tool. Manage scripts, compare, version & deploy new object versions, perform automatic testing of database objects..all in a click.
 
