@@ -15,7 +15,7 @@ _https://i.imgsafe.org/51ceb08f22.jpg_
 ![Compare Object Version](https://i.imgsafe.org/51ceb08f22.jpg)
 
 ## Simple and deploy-aware task management is designed to dazzle you
--https://i.imgsafe.org/5777c65206.jpg_
+_https://i.imgsafe.org/5777c65206.jpg_
 ![Task Management](https://i.imgsafe.org/5777c65206.jpg)
 
 
