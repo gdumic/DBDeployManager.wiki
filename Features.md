@@ -1,10 +1,5 @@
 # Features
 
-## Promo poster
-_https://i.imgsafe.org/579263a73d.jpg_
-![Promo poster](https://i.imgsafe.org/579263a73d.jpg)
-
-
 ## Manage DB Objects, compare and deploy to your project environments
 _https://i.imgsafe.org/51c9835913.jpg_
 ![Manage DB Objects](https://i.imgsafe.org/51c9835913.jpg)
