@@ -1,5 +1,5 @@
 ![Promo poster](https://i.imgsafe.org/57d756a275.png)
-## Where other development tools stop, Deploy Manager begins. 
+### Where other development tools stop, Deploy Manager begins. 
 
 We realized, as database developers, we do so much more then coding. Just imagine, every single day you deal with: 
 * multiple tasks (obviously)
